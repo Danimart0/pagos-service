@@ -6,6 +6,8 @@ spring:
   data:
     mongodb:
       uri: ${MONGO_URI:mongodb://localhost:27017/pagos_db}
+  kafka:
+    bootstrap-servers: ${KAFKA_URI:localhost:9092}
 eureka:
   client:
     service-url:

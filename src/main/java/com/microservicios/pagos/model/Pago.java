@@ -10,6 +10,7 @@ public class Pago {
     private String ordenId;
     private Double monto;
     private String status;
+    private String email;  // email del cliente para notificaciones
 
     public Pago() {}
 
@@ -21,4 +22,6 @@ public class Pago {
     public void setMonto(Double monto) { this.monto = monto; }
     public String getStatus() { return status; }
     public void setStatus(String status) { this.status = status; }
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
 }
